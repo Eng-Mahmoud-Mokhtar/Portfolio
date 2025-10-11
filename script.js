@@ -5,7 +5,57 @@
 
 // Projects Data
 const projects = [
+      {
+  title: 'OEMDOC',
+  role: 'Car Spare Parts App',
+  description:
+    'A smart and easy-to-use car spare parts application helping users find the right spare parts by car type and model, with integrated shopping, secure payments, and fast delivery. Main features include main dashboard with categories and best-selling products, smart search by name or code, car selection by make, model, and year, high-quality product details, cart management with totals, multiple payment options, fast delivery tracking, user account management, notifications, favorites, and direct support.',
+  technologies: [
+    'Flutter',
+    'Dart',
+    'Firebase',
+    'REST API',
+    'Local Storage',
+    'Responsive UI',
+    'Payment Gateway'
+  ],
+  image: 'images/iPhone 13 Pro.png',
+  progress: 95,
+},
+{
+  title: 'FitForge',
+  role: 'Offline Fitness App',
+  description:
+    'A fully offline fitness application designed to help users achieve their fitness goals (bulking or cutting). It offers complete body assessment (BMI, BMR, caloric needs), daily nutrition calculation, food library, workouts categorized by muscle group, ready-made training programs, recovery and injury prevention tips, activity tracking (steps and calories burned), progress reports, and a knowledge base for sleep, supplements, and nutrition tips. Works completely offline with a modern, user-friendly interface and local data storage.',
+  technologies: [
+    'Flutter',
+    'Dart',
+    'Local Storage',
+    'Responsive UI',
+    'Offline Capabilities'
+  ],
+  image: 'images/mockup-featuring-two-iphones-x-floating-against-a-solid-color-background-28764.png',
+  progress: 100,
+},
   {
+  title: 'Manarah',
+  role: 'Islamic App',
+  description:
+    'A comprehensive Islamic application offering the full Quran for reading offline, audio recitations from top reciters, flexible Azkar library, integrated digital Tasbih, accurate prayer times with countdowns, customizable Adhan notifications (implemented in Kotlin), Qibla compass, daily prayer tracking with missed prayers management, and reminders for unperformed prayers. Provides a complete spiritual experience for users.',
+  technologies: [
+    'Flutter',
+    'Dart',
+    'Kotlin (Adhan Module)',
+    'SQLite',
+    'Audio Streaming',
+    'Prayer Times API',
+    'Geolocation',
+    'Local Notifications',
+    'Responsive UI'
+  ],
+  image: 'images/47c61803-4128-42a1-a509-ffb81ce65a37-removebg-preview.png',
+  progress: 100,
+},{
     title: 'Skin Scan Tech',
     role: 'AI Medical Diagnosis',
     description:
@@ -170,63 +220,29 @@ const projects = [
       'Google Maps API',
       'Geolocation',
       'Attendance System',
-      'images\Frame 1000004492 1.png'
+    'Responsive UI'
     ],
     image: 'images/Frame 1000004492 1.png',
     progress: 96,
   },
-  {
-  title: 'OEMDOC',
-  role: 'Car Spare Parts App',
-  description:
-    'A smart and easy-to-use car spare parts application helping users find the right spare parts by car type and model, with integrated shopping, secure payments, and fast delivery. Main features include main dashboard with categories and best-selling products, smart search by name or code, car selection by make, model, and year, high-quality product details, cart management with totals, multiple payment options, fast delivery tracking, user account management, notifications, favorites, and direct support.',
-  technologies: [
-    'Flutter',
-    'Dart',
-    'Firebase',
-    'REST API',
-    'Local Storage',
-    'Responsive UI',
-    'Payment Gateway'
-  ],
-  image: 'images/iPhone 13 Pro.png',
-  progress: 95,
-},
 {
-  title: 'FitForge',
-  role: 'Offline Fitness App',
+  title: 'Tawq Al-Najah',
+  role: 'Large Multi-Vendor E-Commerce',
   description:
-    'A fully offline fitness application designed to help users achieve their fitness goals (bulking or cutting). It offers complete body assessment (BMI, BMR, caloric needs), daily nutrition calculation, food library, workouts categorized by muscle group, ready-made training programs, recovery and injury prevention tips, activity tracking (steps and calories burned), progress reports, and a knowledge base for sleep, supplements, and nutrition tips. Works completely offline with a modern, user-friendly interface and local data storage.',
+    'A large-scale e-commerce platform designed for multiple vendors, shops, and charitable organizations. It supports product listings, inventory management, secure online payments, and allows vendors to manually update order status directly in the app. The platform provides a seamless shopping experience for users while giving vendors and organizations advanced management tools.',
   technologies: [
-    'Flutter',
     'Dart',
-    'Local Storage',
-    'Responsive UI',
-    'Offline Capabilities'
-  ],
-  image: 'images/WhatsApp Image 2025-09-28 at 1.32.24 AM.jpeg',
-  progress: 100,
-},
-  {
-  title: 'Manarah',
-  role: 'Islamic App',
-  description:
-    'A comprehensive Islamic application offering the full Quran for reading offline, audio recitations from top reciters, flexible Azkar library, integrated digital Tasbih, accurate prayer times with countdowns, customizable Adhan notifications (implemented in Kotlin), Qibla compass, daily prayer tracking with missed prayers management, and reminders for unperformed prayers. Provides a complete spiritual experience for users.',
-  technologies: [
     'Flutter',
-    'Dart',
-    'Kotlin (Adhan Module)',
-    'SQLite',
-    'Audio Streaming',
-    'Prayer Times API',
-    'Geolocation',
-    'Local Notifications',
+    'Bloc (Cubit)',
+    'Payment Gateway Integration',
+    'Multi-Vendor Management',
+    'Inventory & Order System',
+    'Charity Integration',
     'Responsive UI'
   ],
-  image: 'images/47c61803-4128-42a1-a509-ffb81ce65a37-removebg-preview.png',
-  progress: 100,
+  image: 'images/4d1cf468-d627-401b-8dce-558d47d90027-removebg-preview.png',
+  progress: 92,
 }
-
 ];
 
 // ========================================
