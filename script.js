@@ -1,612 +1,662 @@
 // ========================================
-// Professional Space Theme Portfolio
-// Mahmoud Mokhtar - Mobile Developer & AI Enthusiast
+// Mahmoud Mokhtar, Portfolio
 // ========================================
 
-// Projects Data
+'use strict';
+
+// ----------------------------------------
+// Projects data
+// status: 'live' = delivered, 'grad' = graduation project
+// category: mobile | backend | ai | commerce | business | lifestyle
+// ----------------------------------------
 const projects = [
-      {
-  title: 'OEMDOC',
-  role: 'Car Spare Parts App',
-  description:
-    'A smart and easy-to-use car spare parts application helping users find the right spare parts by car type and model, with integrated shopping, secure payments, and fast delivery. Main features include main dashboard with categories and best-selling products, smart search by name or code, car selection by make, model, and year, high-quality product details, cart management with totals, multiple payment options, fast delivery tracking, user account management, notifications, favorites, and direct support.',
-  technologies: [
-    'Flutter',
-    'Dart',
-    'Firebase',
-    'REST API',
-    'Local Storage',
-    'Responsive UI',
-    'Payment Gateway'
-  ],
-  image: 'images/iPhone 13 Pro.png',
-  progress: 95,
-},
-{
-  title: 'FitForge',
-  role: 'Offline Fitness App',
-  description:
-    'A fully offline fitness application designed to help users achieve their fitness goals (bulking or cutting). It offers complete body assessment (BMI, BMR, caloric needs), daily nutrition calculation, food library, workouts categorized by muscle group, ready-made training programs, recovery and injury prevention tips, activity tracking (steps and calories burned), progress reports, and a knowledge base for sleep, supplements, and nutrition tips. Works completely offline with a modern, user-friendly interface and local data storage.',
-  technologies: [
-    'Flutter',
-    'Dart',
-    'Local Storage',
-    'Responsive UI',
-    'Offline Capabilities'
-  ],
-  image: 'images/mockup-featuring-two-iphones-x-floating-against-a-solid-color-background-28764.png',
-  progress: 100,
-},
-  {
-  title: 'Manarah',
-  role: 'Islamic App',
-  description:
-    'A comprehensive Islamic application offering the full Quran for reading offline, audio recitations from top reciters, flexible Azkar library, integrated digital Tasbih, accurate prayer times with countdowns, customizable Adhan notifications (implemented in Kotlin), Qibla compass, daily prayer tracking with missed prayers management, and reminders for unperformed prayers. Provides a complete spiritual experience for users.',
-  technologies: [
-    'Flutter',
-    'Dart',
-    'Kotlin (Adhan Module)',
-    'SQLite',
-    'Audio Streaming',
-    'Prayer Times API',
-    'Geolocation',
-    'Local Notifications',
-    'Responsive UI'
-  ],
-  image: 'images/47c61803-4128-42a1-a509-ffb81ce65a37-removebg-preview.png',
-  progress: 100,
-},{
-    title: 'Skin Scan Tech',
-    role: 'AI Medical Diagnosis',
-    description:
-      'An innovative medical app that uses artificial intelligence to accurately analyze skin images and diagnose various skin conditions such as burns and skin cancer. It offers intelligent medical consultations through a chatbot, along with a system to track case progress and treatment updates.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Firebase',
-      'Cubit (Bloc)',
-      'REST API',
-      'WebView',
-      'Local Storage',
-      'Chatbot Integration',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 1000004482.png',
-    progress: 95,
-  },
-  {
-    title: 'Lumpy Skin Disease',
-    role: 'Veterinary Health App',
-    description:
-      'A smart application designed for veterinarians and livestock owners to enable early and accurate detection of skin diseases in animals, especially Lumpy Skin Disease, which commonly affects cattle.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Firebase',
-      'Cubit (Bloc)',
-      'REST API',
-      'WebView',
-      'Local Storage',
-      'Chatbot Integration',
-      'Responsive UI'
-    ],
-        image: 'images/Frame 1000004480.png',
-    progress: 90,
-  },
-  {
-    title: 'Cashier',
-    role: 'Café Management System',
-    description:
-      'A desktop application designed specifically for café owners, providing comprehensive management of orders, tables, sales, and inventory. It allows accurate tracking of all operations, easy reporting, and full control over workflow.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Getx',
-      'REST API',
-      'Local Storage',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 36.png',
-    progress: 92,
-  },
-  {
-    title: 'Kayan & Manager',
-    role: 'Sports Business Platform',
-    description:
-      'This app is specifically designed for business owners in the sports sector, providing a comprehensive platform to manage products, handle sales, and promote their businesses through ads and Reels videos. '
-      + 'It ensures a secure environment with verified accounts to build trust and includes powerful tools for tracking orders, monitoring earnings, and securely withdrawing funds. '
-      + 'Perfect for gym owners, sports academies, field managers, and sports store owners aiming to streamline and digitize their operations.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Cubit (Bloc)',
-      'Payment Gateway',
-      'RESTful API',
-      'Push Notifications',
-      'MVVM Architecture',
-      'Responsive UI',
-      'Admin Dashboard'
-    ],
-    image: 'images/Frame 1000004478.png',
-    progress: 93,
-  },
-  {
-    title: 'BK',
-    role: 'Real Estate Super App',
-    description:
-      'Your all-in-one real estate hub — buy, sell, or rent with trusted brokers, explore top compounds, connect with contractors, interior designers, engineers, and workers. '
-      + 'Access essential construction materials and all government real estate services — smart, seamless, and at your fingertips.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Cubit (Bloc)',
-      'REST API',
-      'Google Maps API',
-      'Payment Gateway',
-      'Admin Dashboard',
-      'Push Notifications',
-      'Localization',
-      'MVVM Architecture',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 35 (1).png',
-    progress: 95,
-  },
-  {
-    title: 'YIACO',
-    role: 'Car Parking App',
-    description:
-      'An innovative car parking application designed to offer users a seamless parking experience. Customers can request a valet driver to pick up their car, park it, and return it when needed. '
-      + 'The app provides two versions: one for customers and one for valet drivers — all managed through a central dashboard for full control over requests, assignments, and real-time updates. '
-      + 'Each car is linked to a unique barcode for efficient tracking, and secure messaging allows communication between customer and valet. Robust authentication and encryption ensure a safe and reliable user experience.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Cubit (Bloc)',
-      'REST API',
-      'Admin Dashboard',
-      'Payment Gateway',
-      'Google Maps API',
-      'Push Notifications',
-      'MVVM Architecture',
-      'Barcode Scanner',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 1000004479.png',
-    progress: 94,
-  },
-  {
-    title: 'Tamanena',
-    role: 'Islamic App',
-    description:
-      'A unique Islamic app that offers the full Quran with text and audio recitations. It accurately displays prayer times based on user location with timely reminders. The app also includes Hadith collections, daily prayers (Azkar), a digital Tasbih, Q&A, and the 99 Names of Allah — providing users with a complete spiritual experience.',
-    technologies: [
-      'Flutter',
-      'Dart',
-      'Quran API',
-      'Audio Streaming',
-      'Prayer Times API',
-      'Location Services',
-      'Local Notifications',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 1000004495 1.png',
-    progress: 100,
-  },
-  {
-    title: 'MoviesApp',
-    role: 'Task for Client App',
-    description:
-      'An entertainment app that allows users to explore and watch the latest movies and TV shows with ease. It features a smooth user interface, powerful search, categories, and a favorites list.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Cubit (Bloc)',
-      'REST API',
-      'Responsive UI'
-    ],
-    image: 'images/Frame 1000004481.png',
-    progress: 90,
-  },
-  {
-    title: 'WorkZone',
-    role: 'Smart Attendance App',
-    description:
-      'A smart attendance management app designed for employees. It allows users to check in only when they are physically present within the company’s geolocation and restricts check-out to specific working hours. The app ensures accurate and secure tracking of attendance based on real-time location.',
-    technologies: [
-      'Dart',
-      'Flutter',
-      'Bloc (Cubit)',
-      'Google Maps API',
-      'Geolocation',
-      'Attendance System',
-    'Responsive UI'
-    ],
-    image: 'images/Frame 1000004492 1.png',
-    progress: 96,
-  },
-{
-  title: 'Tawq Al-Najah',
-  role: 'Large Multi-Vendor E-Commerce',
-  description:
-    'A large-scale e-commerce platform designed for multiple vendors, shops, and charitable organizations. It supports product listings, inventory management, secure online payments, and allows vendors to manually update order status directly in the app. The platform provides a seamless shopping experience for users while giving vendors and organizations advanced management tools.',
-  technologies: [
-    'Dart',
-    'Flutter',
-    'Bloc (Cubit)',
-    'Payment Gateway Integration',
-    'Multi-Vendor Management',
-    'Inventory & Order System',
-    'Charity Integration',
-    'Responsive UI'
-  ],
-  image: 'images/4d1cf468-d627-401b-8dce-558d47d90027-removebg-preview.png',
-  progress: 92,
-}
+    {
+        title: 'HULK FITNESS',
+        role: 'My Own Fitness Business · App + Admin Dashboard',
+        label: 'Own Product · Full-Stack · Mobile · Backend · AI',
+        category: ['mobile', 'backend', 'ai', 'business'],
+        status: 'live',
+        featured: true,
+        image: 'assets/img/hulk-fitness.webp',
+        summary: 'My own fitness business, which I own and run. I built the whole product myself: the Flutter app for members, a web admin dashboard to run the business, the FastAPI backend, and the AI features.',
+        description: 'HULK FITNESS is my own business. I am its owner, and I designed and built the entire product end to end. Members get a Flutter app that turns their body profile and goal into daily calories and macros, AI food recognition and meal logging, coach-built workout and nutrition plans, a smart training engine, and progress reports. Private memberships are activated with server-verified codes, and Prime plans are billed through Google Play. I run the business from a bilingual (Arabic / English) admin dashboard that I also built: users and memberships, revenue and finance, analytics, ads, referrals and rewards, AI settings, feature access, app content, and system health, all on a FastAPI backend with offline-first sync.',
+        contribution: [
+            'Business owner: product vision, pricing, and operations',
+            'Built the Flutter mobile app for members (Android & iOS)',
+            'Built the web admin dashboard I use to run the business',
+            'Built the FastAPI backend, database, JWT & OTP authentication, and security',
+            'Integrated AI food recognition, meal logging, and an AI assistant',
+            'Set up Google Play billing, memberships, and the referral program'
+        ],
+        features: [
+            'Personalized calories and macros (BMR / TDEE)',
+            'AI food recognition and meal logging by text or photo',
+            'Coach-built workout and nutrition plans',
+            'Smart training engine and timed workout sessions',
+            'Private memberships and Prime subscriptions (Google Play Billing)',
+            'Referral and rewards program',
+            'Admin dashboard: users, memberships, finance, and analytics',
+            'Admin dashboard: ads, AI settings, feature access, and app content',
+            'Offline-first sync across devices',
+            'Arabic and English, push notifications'
+        ],
+        technologies: ['Flutter', 'Dart', 'FastAPI', 'Python', 'MySQL', 'SQLAlchemy', 'Bloc / Cubit', 'Clean Architecture', 'Flutter Web (Admin)', 'JWT & OTP Auth', 'Google Play Billing', 'AI Food Recognition', 'Push Notifications', 'Localization']
+    },
+    {
+        title: 'Manarah',
+        role: 'Islamic Lifestyle App',
+        label: 'Lifestyle · Islamic Applications',
+        category: ['lifestyle', 'mobile'],
+        status: 'live',
+        image: 'assets/img/manarah.webp',
+        playStore: 'https://play.google.com/store/apps/details?id=com.mahmoud.manarah2',
+        summary: 'An Islamic lifestyle application featuring offline Quran access, recitations, Azkar, prayer times, and native Android Adhan functionality.',
+        description: 'An Islamic app with the full Quran offline, audio recitations, Azkar, prayer times, and prayer tracking. Adhan notifications are built as a native Kotlin module.',
+        features: [
+            'Full Quran offline with audio recitations',
+            'Prayer times with countdown and Qibla compass',
+            'Adhan notifications (native Kotlin)',
+            'Prayer tracker with missed-prayer management',
+            'Azkar library and digital Tasbih',
+            'Daily verse reminders'
+        ],
+        technologies: ['Flutter', 'Dart', 'Kotlin', 'SQLite']
+    },
+    {
+        title: 'My Tasks',
+        role: 'Daily Task Manager',
+        label: 'Productivity · Published on Google Play',
+        category: ['lifestyle', 'mobile'],
+        status: 'live',
+        image: 'assets/img/my-tasks.webp',
+        playStore: 'https://play.google.com/store/apps/details?id=com.mahmoudmokhtar.mytasks',
+        summary: 'A simple, ad-free daily task manager with a daily goal progress tracker and light/dark themes. No account needed.',
+        description: 'A clean, lightweight app for organizing daily tasks. Add tasks from a quick bottom sheet, check them off, and watch the Today\'s Goal card track your progress. Works fully offline with no sign-up and no ads. Published and live on Google Play.',
+        features: [
+            'Quick task entry from a bottom sheet',
+            'Today\'s Goal progress tracker',
+            'Complete and delete tasks',
+            'Light and dark themes',
+            'Arabic and English task text',
+            'No account required, no ads'
+        ],
+        contribution: [
+            'Designed and built the app end to end',
+            'Handled the release: signing, AAB build, and the Google Play listing'
+        ],
+        technologies: ['Flutter', 'Dart', 'Local Storage', 'Material 3']
+    },
+    {
+        title: 'Shakalista',
+        role: 'Brand Website & Landing Pages',
+        label: 'Web · Landing Page · Live Website',
+        category: ['business', 'commerce'],
+        status: 'live',
+        image: 'assets/img/shakalista.webp',
+        website: 'https://shakalista.com/',
+        summary: 'A bilingual (Arabic / English) brand website for Shakalista: Egyptian handcrafts, travel experiences across Egypt, and digital marketing services.',
+        description: 'A live, multi-page brand website for Shakalista, a brand that brings together authentic Egyptian handcrafts, travel experiences, and digital marketing services. It features a cinematic Nile video hero, smooth scroll animations, an interactive map of Egypt for planning trips, and a full Arabic / English switch with right-to-left support. Contact and trip requests go straight to WhatsApp and email.',
+        features: [
+            'Landing page with a cinematic video hero',
+            'Arabic / English with full RTL support',
+            'Interactive Egypt map to explore destinations and plan a trip',
+            'Digital marketing services pages',
+            'Trip requests and contact via WhatsApp and email',
+            'Scroll animations, responsive on every screen size',
+            'SEO-ready and optimized images'
+        ],
+        technologies: ['HTML5', 'CSS3', 'JavaScript', 'GSAP', 'SVG Map', 'Responsive Design', 'RTL / i18n']
+    },
+    {
+        title: 'Tawq Al-Najah',
+        role: 'Multi-Vendor Marketplace',
+        label: 'E-Commerce · Multi-Vendor',
+        category: ['commerce', 'mobile'],
+        status: 'live',
+        image: 'assets/img/tawq-alnajah.webp',
+        summary: 'A multi-vendor marketplace supporting vendors, shops, and charities with product listings, inventory, orders, and payment workflows.',
+        description: 'A large e-commerce platform for multiple vendors, shops, and charitable organizations, combining a shopping experience for users with management tools for sellers.',
+        features: [
+            'Multi-vendor storefronts',
+            'Charity organization support',
+            'Inventory and order management',
+            'Vendor-controlled order status updates',
+            'Online payments'
+        ],
+        technologies: ['Flutter', 'Dart', 'Bloc / Cubit', 'Payment Gateway']
+    },
+    {
+        title: 'Kayan & Manager',
+        role: 'Sports Business Platform',
+        label: 'Business Platform',
+        category: ['business', 'mobile'],
+        status: 'live',
+        image: 'assets/img/kayan-manager.webp',
+        summary: 'A sports platform with two apps: Kayan for players and Manager for sports businesses such as gyms, academies, and stores.',
+        description: 'A sports platform with two apps. Kayan lets players book football fields, organize challenges, connect with gyms and trainers, and reserve pools. Manager lets sports businesses (gyms, academies, field managers, and sports stores) manage products and sales, promote their business with ads and Reels videos, and withdraw earnings within a network of verified accounts.',
+        features: [
+            'Football field booking and challenges',
+            'Gym, trainer, and pool reservations',
+            'Product and sales management',
+            'Ads and Reels video promotion',
+            'Verified business accounts',
+            'Order tracking and earnings reports',
+            'Fund withdrawals'
+        ],
+        technologies: ['Flutter', 'Dart', 'Bloc / Cubit', 'MVVM']
+    },
+    {
+        title: 'OEMDOC',
+        role: 'Car Spare Parts Marketplace',
+        label: 'E-Commerce · Mobile',
+        category: ['commerce', 'mobile'],
+        status: 'live',
+        image: 'assets/img/oemdoc.webp',
+        summary: 'An automotive marketplace for Syria, Lebanon, and Jordan: check cars by chassis number, buy and sell spare parts, and track deliveries.',
+        description: 'An automotive marketplace serving Syria, Lebanon, and Jordan. Users check cars by chassis number, find compatible spare parts by make, model, and year, buy and sell parts, and track their deliveries.',
+        features: [
+            'Car check by chassis number',
+            'Search by part name or code',
+            'Car selection by make, model, and year',
+            'Categories, best sellers and product pages',
+            'Cart and checkout',
+            'Delivery tracking and order history',
+            'Favorites, notifications, and in-app support'
+        ],
+        technologies: ['Flutter', 'Dart', 'Firebase', 'REST API']
+    },
+    {
+        title: 'BK',
+        role: 'Building Knowledge · Real Estate Super App',
+        label: 'Real Estate · Business Platform',
+        category: ['business', 'mobile'],
+        status: 'live',
+        image: 'assets/img/bk-real-estate.webp',
+        summary: 'A real estate platform connecting customers with brokers and service providers for property buying, selling, renting, and related services.',
+        description: 'An all-in-one real estate hub: buy, sell, or rent through brokers; explore compounds; connect with contractors, interior designers, engineers, and workers; and access construction materials and government real estate services.',
+        features: [
+            'Property listings for sale and rent',
+            'Brokers and featured compounds',
+            'Marketplace for contractors, designers, and engineers',
+            'Construction materials catalog',
+            'Government real estate services',
+            'Flexible listing subscriptions'
+        ],
+        technologies: ['Flutter', 'Dart', 'Bloc / Cubit', 'MVVM']
+    },
+    {
+        title: 'Cashier',
+        role: 'Café POS & Management System (Desktop)',
+        label: 'Desktop · Business Systems · Client Project',
+        category: ['business', 'backend'],
+        status: 'live',
+        image: 'assets/img/cashier.webp',
+        summary: 'A complete desktop point-of-sale and management system for cafés: orders, tables, cashier shifts, inventory, receipts, and sales reports in one place.',
+        description: 'A desktop system built for a café to run its daily operations from the counter. Staff take dine-in and takeaway orders, follow each table\'s live status, and print receipts, while the owner manages the menu, prices, and inventory and reviews sales through daily and periodic reports. Built with Flutter Desktop for a fast, reliable experience on Windows.',
+        features: [
+            'Fast order entry for dine-in and takeaway',
+            'Live table management and status',
+            'Menu, categories, and price management',
+            'Inventory tracking',
+            'Receipt printing and order history',
+            'Daily and periodic sales reports',
+            'Cashier shifts and payment tracking'
+        ],
+        contribution: [
+            'Built the desktop application end to end',
+            'Designed the POS flow for speed at the counter',
+            'Implemented reporting, printing, and inventory modules'
+        ],
+        technologies: ['Flutter Desktop', 'Dart', 'GetX', 'REST API', 'Windows']
+    },
+    {
+        title: 'YIACO',
+        role: 'Valet Parking Platform',
+        label: 'Logistics · Business Platform',
+        category: ['business', 'mobile'],
+        status: 'live',
+        image: 'assets/img/yiaco.webp',
+        summary: 'A valet parking ecosystem with separate customer and driver experiences, supported by centralized operational management.',
+        description: 'A valet parking platform where customers request a driver to pick up, park, and return their car. Customer and valet apps are managed from a central dashboard, and every car is tracked with a unique barcode.',
+        features: [
+            'Customer app and valet driver app',
+            'Central dashboard for requests and assignments',
+            'Barcode-based car tracking',
+            'Customer ↔ valet messaging',
+            'Real-time status updates and notifications'
+        ],
+        technologies: ['Flutter', 'Dart', 'Bloc / Cubit', 'MVVM']
+    },
+    {
+        title: 'Tamanena',
+        role: 'Islamic Lifestyle App',
+        label: 'Lifestyle · Islamic Applications',
+        category: ['lifestyle', 'mobile'],
+        status: 'live',
+        image: 'assets/img/tamanena.webp',
+        summary: 'An Islamic lifestyle application providing Quran text and audio, prayer times, Hadith, and Azkar.',
+        description: 'An Islamic app with the Quran in text and audio, location-based prayer times with reminders, Hadith collections, Azkar, a digital Tasbih, Q&A, and the 99 Names of Allah.',
+        features: [
+            'Quran text and audio recitations',
+            'Location-based prayer times and reminders',
+            'Hadith collections and Azkar',
+            'Duas and Friday Sunnah'
+        ],
+        technologies: ['Flutter', 'Dart', 'Quran API', 'Prayer Times API']
+    },
+    {
+        title: 'Skin Scan Tech',
+        role: 'AI Skin Analysis · Graduation Project',
+        label: 'AI · Healthcare · Graduation Project',
+        category: ['ai', 'mobile'],
+        status: 'grad',
+        image: 'assets/img/skin-scan-tech.webp',
+        summary: 'An AI-powered mobile application that analyzes skin images and provides AI-assisted skin condition identification, supported by a medical chatbot.',
+        description: 'An AI-powered mobile application designed to analyze skin images and assist in identifying skin conditions, with a medical chatbot and case progress tracking. Graduation project.',
+        features: [
+            'AI-assisted skin image analysis',
+            'Medical chatbot',
+            'Case progress and treatment tracking',
+            'Firebase-backed accounts'
+        ],
+        contribution: [
+            'Developed the Flutter mobile application',
+            'Implemented application interfaces and user flows',
+            'Integrated Firebase services',
+            'Collaborated with teammates responsible for AI model training and chatbot development'
+        ],
+        technologies: ['Flutter', 'Dart', 'Firebase', 'Bloc / Cubit']
+    },
+    {
+        title: 'Lumpy Skin Disease',
+        role: 'AI Veterinary App · Graduation Project',
+        label: 'AI · Healthcare · Veterinary · Graduation Project',
+        category: ['ai', 'mobile'],
+        status: 'grad',
+        image: 'assets/img/lumpy-skin.webp',
+        summary: 'An AI-assisted veterinary application designed to help identify potential Lumpy Skin Disease in cattle through image analysis.',
+        description: 'An application for veterinarians and livestock owners that supports early detection of skin diseases in animals, especially Lumpy Skin Disease in cattle, through image analysis.',
+        features: [
+            'AI-assisted image analysis',
+            'Veterinary chatbot assistance',
+            'Firebase-backed accounts'
+        ],
+        technologies: ['Flutter', 'Dart', 'Firebase', 'Bloc / Cubit']
+    }
 ];
 
-// ========================================
-// Space Background Canvas
-// ========================================
+const WHATSAPP_NUMBER = '201017900067';
+const WHATSAPP_MESSAGE = 'Hello Mahmoud, I would like to discuss an opportunity with you.';
+
+const $ = (sel, ctx = document) => ctx.querySelector(sel);
+const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isSmallScreen = window.matchMedia('(max-width: 680px)').matches;
+
+const escapeHTML = (str) => String(str).replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[c]));
+
+// ----------------------------------------
+// Background: starfield (fixed to viewport)
+// ----------------------------------------
 function initSpaceBackground() {
-    const canvas = document.getElementById('spaceCanvas');
-    const ctx = canvas.getContext('2d');
-    
-    function resize() {
-        canvas.width = window.innerWidth;
-        canvas.height = document.documentElement.scrollHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize);
-
-    // Create stars
-    const stars = [];
-    const starCount = 600;
-
-    for (let i = 0; i < starCount; i++) {
-        stars.push({
-            x: Math.random() * canvas.width,
-            y: Math.random() * canvas.height,
-            size: Math.random() * 2,
-            opacity: Math.random() * 0.8 + 0.2,
-            twinkleSpeed: Math.random() * 0.02 + 0.01
-        });
-    }
-
-    let frame = 0;
-
-    function animate() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-        // Draw nebulas
-        const nebulas = [
-            { x: canvas.width * 0.2, y: canvas.height * 0.3, size: 350, color: 'rgba(91, 74, 157, 0.05)' },
-            { x: canvas.width * 0.7, y: canvas.height * 0.5, size: 450, color: 'rgba(201, 165, 91, 0.04)' },
-            { x: canvas.width * 0.5, y: canvas.height * 0.7, size: 400, color: 'rgba(91, 74, 157, 0.04)' }
-        ];
-
-        nebulas.forEach(nebula => {
-            const gradient = ctx.createRadialGradient(nebula.x, nebula.y, 0, nebula.x, nebula.y, nebula.size);
-            gradient.addColorStop(0, nebula.color);
-            gradient.addColorStop(1, 'transparent');
-            ctx.fillStyle = gradient;
-            ctx.fillRect(nebula.x - nebula.size, nebula.y - nebula.size, nebula.size * 2, nebula.size * 2);
-        });
-
-        // Draw stars
-        stars.forEach(star => {
-            const twinkle = Math.sin(frame * star.twinkleSpeed) * 0.3 + 0.7;
-            const alpha = star.opacity * twinkle;
-
-            ctx.fillStyle = `rgba(232, 233, 237, ${alpha})`;
-            ctx.beginPath();
-            ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
-            ctx.fill();
-
-            if (star.size > 1.2) {
-                const gradient = ctx.createRadialGradient(star.x, star.y, 0, star.x, star.y, star.size * 3);
-                gradient.addColorStop(0, `rgba(201, 165, 91, ${alpha * 0.3})`);
-                gradient.addColorStop(1, 'transparent');
-                ctx.fillStyle = gradient;
-                ctx.beginPath();
-                ctx.arc(star.x, star.y, star.size * 3, 0, Math.PI * 2);
-                ctx.fill();
-            }
-        });
-
-        frame++;
-        requestAnimationFrame(animate);
-    }
-
-    animate();
-}
-
-// ========================================
-// AI Background Canvas
-// ========================================
-function initAIBackground() {
-    const canvas = document.getElementById('aiCanvas');
+    const canvas = $('#spaceCanvas');
     if (!canvas) return;
-    
-    const ctx = canvas.getContext('2d');
-    
-    function resize() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
+    const ctx = canvas.getContext('2d', { alpha: true });
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    let w = 0, h = 0, stars = [], running = true, frame = 0;
+
+    // Pre-rendered glow sprite (avoids creating gradients every frame)
+    const glow = document.createElement('canvas');
+    glow.width = glow.height = 32;
+    const g = glow.getContext('2d');
+    const grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    grad.addColorStop(0, 'rgba(232,233,237,1)');
+    grad.addColorStop(0.25, 'rgba(201,165,91,0.45)');
+    grad.addColorStop(1, 'rgba(201,165,91,0)');
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 32, 32);
+
+    function build() {
+        w = window.innerWidth;
+        h = window.innerHeight;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(220, Math.round((w * h) / 7000));
+        stars = Array.from({ length: count }, () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.4 + 0.3,
+            a: Math.random() * 0.7 + 0.3,
+            s: Math.random() * 0.02 + 0.005,
+            o: Math.random() * Math.PI * 2
+        }));
     }
-    resize();
-    window.addEventListener('resize', resize);
 
-    // Create neural network nodes
-    const nodes = [];
-    const nodeCount = 60;
-    const maxDistance = 150;
-
-    for (let i = 0; i < nodeCount; i++) {
-        nodes.push({
-            x: Math.random() * canvas.width,
-            y: Math.random() * canvas.height,
-            vx: (Math.random() - 0.5) * 0.5,
-            vy: (Math.random() - 0.5) * 0.5
-        });
-    }
-
-    function animate() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-        // Draw grid
-        const gridSize = 40;
-        ctx.strokeStyle = 'rgba(59, 130, 246, 0.08)';
-        ctx.lineWidth = 0.5;
-
-        for (let x = 0; x < canvas.width; x += gridSize) {
-            ctx.beginPath();
-            ctx.moveTo(x, 0);
-            ctx.lineTo(x, canvas.height);
-            ctx.stroke();
+    function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (const st of stars) {
+            const alpha = reduceMotion ? st.a : st.a * (0.65 + Math.sin(frame * st.s + st.o) * 0.35);
+            ctx.globalAlpha = alpha;
+            if (st.r > 1.3) {
+                const size = st.r * 6;
+                ctx.drawImage(glow, st.x - size / 2, st.y - size / 2, size, size);
+            } else {
+                ctx.fillStyle = '#E8E9ED';
+                ctx.fillRect(st.x, st.y, st.r, st.r);
+            }
         }
-
-        for (let y = 0; y < canvas.height; y += gridSize) {
-            ctx.beginPath();
-            ctx.moveTo(0, y);
-            ctx.lineTo(canvas.width, y);
-            ctx.stroke();
-        }
-
-        // Update node positions
-        nodes.forEach(node => {
-            node.x += node.vx;
-            node.y += node.vy;
-
-            if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
-            if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
-
-            node.x = Math.max(0, Math.min(canvas.width, node.x));
-            node.y = Math.max(0, Math.min(canvas.height, node.y));
-        });
-
-        // Draw connections
-        nodes.forEach((node, i) => {
-            nodes.forEach((otherNode, j) => {
-                if (i === j) return;
-
-                const dx = node.x - otherNode.x;
-                const dy = node.y - otherNode.y;
-                const distance = Math.sqrt(dx * dx + dy * dy);
-
-                if (distance < maxDistance) {
-                    const opacity = (1 - distance / maxDistance) * 0.3;
-                    ctx.strokeStyle = `rgba(59, 130, 246, ${opacity})`;
-                    ctx.lineWidth = 0.5;
-                    ctx.beginPath();
-                    ctx.moveTo(node.x, node.y);
-                    ctx.lineTo(otherNode.x, otherNode.y);
-                    ctx.stroke();
-                }
-            });
-        });
-
-        // Draw nodes
-        nodes.forEach(node => {
-            const gradient = ctx.createRadialGradient(node.x, node.y, 0, node.x, node.y, 6);
-            gradient.addColorStop(0, 'rgba(201, 165, 91, 0.4)');
-            gradient.addColorStop(0.5, 'rgba(59, 130, 246, 0.2)');
-            gradient.addColorStop(1, 'transparent');
-            ctx.fillStyle = gradient;
-            ctx.beginPath();
-            ctx.arc(node.x, node.y, 6, 0, Math.PI * 2);
-            ctx.fill();
-
-            ctx.fillStyle = 'rgba(232, 233, 237, 0.8)';
-            ctx.beginPath();
-            ctx.arc(node.x, node.y, 2, 0, Math.PI * 2);
-            ctx.fill();
-        });
-
-        requestAnimationFrame(animate);
+        ctx.globalAlpha = 1;
     }
 
-    animate();
+    function loop() {
+        if (!running) return;
+        frame++;
+        if (frame % 2 === 0) draw(); // ~30fps is plenty for twinkling
+        requestAnimationFrame(loop);
+    }
+
+    build();
+    draw();
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => { build(); draw(); }, 150);
+    }, { passive: true });
+
+    if (reduceMotion) return;
+
+    document.addEventListener('visibilitychange', () => {
+        running = !document.hidden;
+        if (running) requestAnimationFrame(loop);
+    });
+    requestAnimationFrame(loop);
 }
 
-// ========================================
-// Render Projects
-// ========================================
+// ----------------------------------------
+// Projects grid + filters
+// ----------------------------------------
 function renderProjects() {
-    const grid = document.querySelector('.projects-grid');
+    const grid = $('#projectsGrid');
     if (!grid) return;
 
-    grid.innerHTML = projects.map((project, index) => `
-        <div class="project-card fade-in-on-scroll" onclick="openProjectModal(${index})">
-            <div class="project-image">
-                <img src="${project.image}" alt="${project.title}">
-                <div class="project-overlay"></div>
-                <div class="project-icon">
-                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
-                    </svg>
+    grid.innerHTML = projects.map((p, i) => {
+        const shown = p.technologies.slice(0, 4);
+        const extra = p.technologies.length - shown.length;
+        const badge = statusBadge(p);
+        const highlights = p.highlights
+            ? `<ul class="project-highlights">${p.highlights.map((h) => `<li>${escapeHTML(h)}</li>`).join('')}</ul>`
+            : '';
+        return `
+        <button type="button" class="project-card reveal${p.featured ? ' featured' : ''}" data-index="${i}" data-category="${p.category.join(' ')}"
+                aria-label="${escapeHTML(p.title)}: view details" style="--d:${(i % 3) * 80}ms">
+            <div class="project-media">
+                <img src="${p.image}" alt="${escapeHTML(p.title)} app screens" loading="lazy" decoding="async" width="960" height="660">
+                ${badge}
+                <span class="project-open" aria-hidden="true"><svg class="icon-sm"><use href="#i-expand"/></svg></span>
+            </div>
+            <div class="project-body">
+                <h3>${escapeHTML(p.title)}</h3>
+                <p class="project-summary">${escapeHTML(p.summary)}</p>
+                ${highlights}
+                <div class="tags">
+                    ${shown.map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join('')}
+                    ${extra > 0 ? `<span class="tag more">+${extra}</span>` : ''}
                 </div>
             </div>
-            <div class="project-content">
-                <h3>${project.title}</h3>
-                <p class="project-role">${project.role}</p>
-                <p class="project-description">${project.description}</p>
-                <div class="project-tags">
-                    ${project.technologies.slice(0, 3).map(tech => `
-                        <span class="project-tag">${tech}</span>
-                    `).join('')}
-                </div>
-            </div>
-        </div>
-    `).join('');
+        </button>`;
+    }).join('');
+
+    grid.addEventListener('click', (e) => {
+        const card = e.target.closest('.project-card');
+        if (card) openProjectModal(Number(card.dataset.index), card);
+    });
+
+    // Buttons elsewhere on the page that open a project by title
+    $$('[data-project]').forEach((btn) => btn.addEventListener('click', () => {
+        const index = projects.findIndex((p) => p.title === btn.dataset.project);
+        if (index >= 0) openProjectModal(index, btn);
+    }));
 }
 
-// ========================================
-// Project Modal
-// ========================================
-function openProjectModal(index) {
-    const project = projects[index];
-    const modal = document.getElementById('projectModal');
-    const modalBody = document.getElementById('modalBody');
+function statusBadge(p) {
+    if (p.status === 'grad') return '<span class="project-badge">Graduation project</span>';
+    return '';
+}
 
-    modalBody.innerHTML = `
-        <div class="modal-image">
-            <img src="${project.image}" alt="${project.title}">
+// ----------------------------------------
+// Project modal
+// ----------------------------------------
+let lastFocused = null;
+
+function openProjectModal(index, trigger) {
+    const p = projects[index];
+    if (!p) return;
+    const modal = $('#projectModal');
+    lastFocused = trigger || document.activeElement;
+
+
+    $('#modalBody').innerHTML = `
+        <div class="modal-media">
+            <img src="${p.image}" alt="${escapeHTML(p.title)} app screens" decoding="async">
         </div>
-        <h2 class="modal-title">${project.title}</h2>
-        <p class="modal-role">${project.role}</p>
-        <p class="modal-description">${project.description}</p>
-        
-        <h4 class="modal-tech-title">Technologies Used</h4>
-        <div class="modal-tech-tags">
-            ${project.technologies.map(tech => `
-                <span class="project-tag">${tech}</span>
-            `).join('')}
-        </div>
-        
-        <div class="modal-progress-label">
-            <span>Development Progress</span>
-            <span style="color: var(--stellar-gold); font-weight: 600;">${project.progress}%</span>
-        </div>
-        <div class="modal-progress-bar">
-            <div class="modal-progress-fill" style="width: ${project.progress}%"></div>
+        <h2 class="modal-title" id="modalTitle">${escapeHTML(p.title)}</h2>
+        <p class="modal-desc">${escapeHTML(p.description)}</p>
+        ${p.playStore ? `
+        <a class="play-link" href="${escapeHTML(p.playStore)}" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-sm"><use href="#i-play"/></svg>
+            Get it on Google Play
+            <svg class="icon-sm"><use href="#i-arrow"/></svg>
+        </a>` : ''}
+        ${p.website ? `
+        <a class="play-link" href="${escapeHTML(p.website)}" target="_blank" rel="noopener noreferrer">
+            Visit the live website
+            <svg class="icon-sm"><use href="#i-arrow"/></svg>
+        </a>` : ''}
+
+        <h4 class="modal-sub">Key features</h4>
+        <ul class="modal-features">
+            ${p.features.map((f) => `<li>${escapeHTML(f)}</li>`).join('')}
+        </ul>
+
+        ${p.contribution ? `
+        <h4 class="modal-sub">My contribution</h4>
+        <ul class="modal-features">
+            ${p.contribution.map((c) => `<li>${escapeHTML(c)}</li>`).join('')}
+        </ul>` : ''}
+
+        <h4 class="modal-sub">Tech stack</h4>
+        <div class="tags">
+            ${p.technologies.map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join('')}
         </div>
     `;
 
-    modal.classList.add('active');
+    modal.hidden = false;
+    document.body.classList.add('no-scroll');
+    $('.modal-content', modal).scrollTop = 0;
+    $('.modal-close', modal).focus();
 }
 
 function closeModal() {
-    const modal = document.getElementById('projectModal');
-    modal.classList.remove('active');
+    const modal = $('#projectModal');
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('no-scroll');
+    if (lastFocused) lastFocused.focus();
 }
 
-// Close modal when clicking outside
-document.getElementById('projectModal')?.addEventListener('click', function(e) {
-    if (e.target === this) {
-        closeModal();
-    }
-});
+function initModal() {
+    const modal = $('#projectModal');
+    if (!modal) return;
 
-
-// ========================================
-// Scroll Animations
-// ========================================
-function initScrollAnimations() {
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -100px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                
-                // Animate skill bars
-                if (entry.target.classList.contains('skill-item')) {
-                    const progress = entry.target.querySelector('.skill-progress');
-                    const value = progress.getAttribute('data-progress');
-                    setTimeout(() => {
-                        progress.style.width = value + '%';
-                    }, 200);
-                }
-            }
-        });
-    }, observerOptions);
-
-    document.querySelectorAll('.fade-in-on-scroll, .skill-item').forEach(el => {
-        observer.observe(el);
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal || e.target.closest('[data-close]')) closeModal();
     });
-}
 
-// ========================================
-// Scroll to Top Button
-// ========================================
-function initScrollTopButton() {
-    const btn = document.getElementById('scrollTopBtn');
-    
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 300) {
-            btn.classList.add('visible');
-        } else {
-            btn.classList.remove('visible');
+    document.addEventListener('keydown', (e) => {
+        if (modal.hidden) return;
+        if (e.key === 'Escape') closeModal();
+        if (e.key === 'Tab') {
+            // Keep focus inside the dialog
+            const focusables = $$('button, a[href], [tabindex]:not([tabindex="-1"])', modal);
+            const first = focusables[0];
+            const last = focusables[focusables.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
         }
     });
 }
 
-function scrollToTop() {
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
-}
-
-// ========================================
-// Smooth Scroll to Projects
-// ========================================
-function scrollToProjects() {
-    const projectsSection = document.getElementById('projects');
-    if (projectsSection) {
-        projectsSection.scrollIntoView({ behavior: 'smooth' });
+// ----------------------------------------
+// Reveal on scroll (also triggers skill bars)
+// ----------------------------------------
+function initReveal() {
+    const items = $$('.reveal');
+    if (!('IntersectionObserver' in window) || reduceMotion) {
+        items.forEach((el) => el.classList.add('visible'));
+        return;
     }
+    // Stagger siblings that reveal together (cards in a grid, list items…)
+    const groups = new Map();
+    items.forEach((el) => {
+        if (el.style.getPropertyValue('--d')) return;
+        const list = groups.get(el.parentElement) || [];
+        list.push(el);
+        groups.set(el.parentElement, list);
+    });
+    groups.forEach((list) => {
+        if (list.length > 1) list.forEach((el, i) => el.style.setProperty('--d', `${(i % 4) * 90}ms`));
+    });
+
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            el.classList.add('visible');
+            io.unobserve(el);
+            // Drop the delay once revealed so hover effects respond instantly
+            const delay = parseInt(el.style.getPropertyValue('--d'), 10) || 0;
+            setTimeout(() => el.style.setProperty('--d', '0ms'), delay + 850);
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    items.forEach((el) => io.observe(el));
 }
 
-// ========================================
-// Contact Functions
-// ========================================
-function downloadCV() {
-  const cvUrl = './images/Mahmoud Mokhtar - Flutter Developer.pdf'; 
-  const link = document.createElement('a');
-  link.href = cvUrl;
-  link.download = 'Mahmoud_Mokhtar_CV.pdf';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
+// ----------------------------------------
+// Pointer effects: card light + portrait depth
+// ----------------------------------------
+function initPointerEffects() {
+    if (reduceMotion || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+    const cardSel = '.project-card, .tool-card, .sys-layer, .timeline-card';
+    document.addEventListener('pointermove', (e) => {
+        const card = e.target.closest && e.target.closest(cardSel);
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+    }, { passive: true });
 }
 
-function openWhatsApp() {
-    const phoneNumber = '201017900067';
-    const message = 'Hello Mahmoud, I would like to discuss a project with you.';
-        const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-        window.open(url, '_blank');
+// ----------------------------------------
+// Navbar: scrolled state, active link, mobile menu
+// ----------------------------------------
+function initNavbar() {
+    const navbar = $('#navbar');
+    const toggle = $('#navToggle');
+    const menu = $('#navMenu');
+    const topBtn = $('#scrollTopBtn');
+    const links = $$('.nav-links a');
+
+    let ticking = false;
+    const onScroll = () => {
+        const y = window.scrollY;
+        navbar.classList.toggle('scrolled', y > 20);
+        topBtn.classList.toggle('visible', y > 600);
+        ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+        if (!ticking) { requestAnimationFrame(onScroll); ticking = true; }
+    }, { passive: true });
+    onScroll();
+
+    const setMenu = (open) => {
+        menu.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
+
+    // Highlight the section currently in view
+    const sections = links.map((a) => $(a.getAttribute('href'))).filter(Boolean);
+    const spy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                links.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === `#${entry.target.id}`));
+            }
+        });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach((s) => spy.observe(s));
 }
 
+// ----------------------------------------
+// WhatsApp links: add a prefilled message
+// ----------------------------------------
+function initWhatsApp() {
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+    $$('[data-whatsapp]').forEach((a) => { a.href = url; });
+}
 
-// ========================================
-// Initialize Everything
-// ========================================
-document.addEventListener('DOMContentLoaded', function() {
-    initSpaceBackground();
-    initAIBackground();
+// ----------------------------------------
+// ----------------------------------------
+// ----------------------------------------
+// 3D robot: load the Three.js bundle only when About gets close
+// ----------------------------------------
+function initLazyRobot() {
+    const stage = $('#robotStage');
+    if (!stage) return;
+    const load = () => {
+        const s = document.createElement('script');
+        s.type = 'module';
+        s.src = 'assets/js/robot3d.js';
+        document.head.appendChild(s);
+    };
+    if (!('IntersectionObserver' in window)) { load(); return; }
+    const watch = () => {
+        const io = new IntersectionObserver((entries) => {
+            if (entries.some((e) => e.isIntersecting)) { io.disconnect(); load(); }
+        }, { rootMargin: '150px 0px' });
+        io.observe(stage);
+    };
+    // Wait for the page to finish loading so the 3D bundle never competes with first paint
+    if (document.readyState === 'complete') watch();
+    else window.addEventListener('load', watch, { once: true });
+}
+
+// ----------------------------------------
+// Init
+// ----------------------------------------
+document.addEventListener('DOMContentLoaded', () => {
     renderProjects();
-    initScrollAnimations();
-    initScrollTopButton();
-    
-    console.log('🚀 Portfolio initialized successfully!');
-    console.log('💡 Don\'t forget to:');
-    console.log('   1. Replace WhatsApp number in openWhatsApp() function');
-    console.log('   2. Add your actual CV file and update downloadCV() function');
-    console.log('   3. Update email and phone numbers in the HTML');
-    console.log('   4. Replace project images with your actual project screenshots');
+    initModal();
+    initReveal();
+    initPointerEffects();
+    initLazyRobot();
+    initNavbar();
+    initWhatsApp();
+
+    const year = $('#currentYear');
+    if (year) year.textContent = new Date().getFullYear();
+
+    // Start canvases after first paint so they never block content
+    const startBackgrounds = () => initSpaceBackground();
+    if ('requestIdleCallback' in window) requestIdleCallback(startBackgrounds, { timeout: 600 });
+    else setTimeout(startBackgrounds, 200);
 });

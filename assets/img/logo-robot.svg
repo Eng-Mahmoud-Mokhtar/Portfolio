@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F6FB"/>
+      <stop offset="1" stop-color="#AEB6CC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9CF8F"/>
+      <stop offset="1" stop-color="#B88E3E"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A2340"/>
+      <stop offset="1" stop-color="#05070F"/>
+    </linearGradient>
+    <radialGradient id="eye" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E6FBFF"/>
+      <stop offset=".45" stop-color="#4FD8FF"/>
+      <stop offset="1" stop-color="#1E7BFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- antenna -->
+  <rect x="30.5" y="6" width="3" height="9" rx="1.5" fill="url(#gold)"/>
+  <circle cx="32" cy="6" r="4" fill="url(#gold)"/>
+  <circle cx="32" cy="6" r="1.6" fill="#FFF4D6"/>
+  <!-- ears -->
+  <rect x="3" y="27" width="7" height="16" rx="3.5" fill="url(#gold)"/>
+  <rect x="54" y="27" width="7" height="16" rx="3.5" fill="url(#gold)"/>
+  <!-- head -->
+  <rect x="8" y="14" width="48" height="42" rx="14" fill="url(#shell)"/>
+  <!-- visor -->
+  <rect x="13" y="23" width="38" height="22" rx="10" fill="url(#visor)"/>
+  <!-- eyes -->
+  <circle cx="24" cy="34" r="7" fill="url(#eye)"/>
+  <circle cx="40" cy="34" r="7" fill="url(#eye)"/>
+  <rect x="21.5" y="31" width="5" height="6" rx="2.5" fill="#EFFFFF"/>
+  <rect x="37.5" y="31" width="5" height="6" rx="2.5" fill="#EFFFFF"/>
+  <!-- mouth light -->
+  <rect x="26" y="49" width="12" height="2.5" rx="1.25" fill="url(#gold)"/>
+</svg>

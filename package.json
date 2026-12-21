@@ -1,0 +1,29 @@
+{
+  "name": "mahmoud-mokhtar-portfolio",
+  "version": "3.0.0",
+  "description": "Professional Portfolio - Mahmoud Mokhtar | Flutter Developer & AI Enthusiast",
+  "author": "Mahmoud Mokhtar",
+  "license": "MIT",
+  "homepage": "https://eng-mahmoud-mokhtar.github.io/Portfolio",
+  "scripts": {
+    "start": "npx serve . -l 5500",
+    "build": "npm run images && npm run robot && node build.js",
+    "dev": "npx live-server --port=5500",
+    "preview": "npx serve dist -l 5500",
+    "images": "node optimize-images.js",
+    "robot": "esbuild src/robot3d.js --bundle --minify --format=esm --target=es2020 --outfile=assets/js/robot3d.js"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "esbuild": "^0.28.2",
+    "fs-extra": "^11.4.0",
+    "html-minifier": "^4.0.0",
+    "live-server": "^1.2.2",
+    "serve": "^14.2.6",
+    "sharp": "^0.35.5",
+    "uglify-js": "^3.19.3"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
